@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #ecf0f3;
+  outline: none;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.calculater {
+  background-color: #3c4040;
+  padding: 15px;
+  border-radius: 30px;
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  box-shadow: inset -5px -5px 12px #ffff;
+  box-shadow: inset 5px 5px 12px rgba(0, 0, 0, 0.16);
+  border: 2px solid rgb(0, 0, 0);
+}
+
+input {
+  grid-column: span 4;
+  height: 70px;
+  width: 233px;
+  background-color: #ecf0f3;
+  border: none;
+  border-radius: 30px;
+  box-shadow: inset -5px -5px 12px #ffff;
+  box-shadow: inset 5px 5px 12px rgb(0, 0, 0, 0.16);
+  font-size: 40px;
+  text-align: end;
+  margin: auto;
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+
+button {
+  height: 40px;
+  width: 40px;
+  background-color: #ecf0f3;
+  border: none;
+  box-shadow: inset -5px -5px 12px #ffff;
+  box-shadow: inset 5px 5px 12px rgb(0, 0, 0, 0.16);
+  border-radius: 50%;
+  margin: 8px;
+  font-size: 16px;
+}
+
+.equal {
+  width: 100px;
+  border-radius: 40px;
+  background-color: rgb(195, 253, 174);
+}
+
+.but {
+  background-color: #bbd0f9;
+}
+
+.but1 {
+  background-color: rgb(255, 193, 193);
+}
+
+button:active {
+  background-color: rgb(222, 222, 147);
+}
